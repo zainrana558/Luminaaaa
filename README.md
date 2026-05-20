@@ -9,7 +9,7 @@ A production-grade Netflix-style streaming web app built with **Next.js 15**, **
 - **Supabase Auth** — Email/password, Google, GitHub OAuth
 - **Multi-profile** — Up to 5 profiles per account (Netflix-style)
 - **My List**, **Continue Watching**, **Watch History**, **User Ratings** (1–10)
-- **Premium UI** — Hero banner, drag-scroll rows, detail modals, skeleton loaders, AI search assistant
+- **Premium UI** — Hero banner, drag-scroll rows, detail modals , skeleton loaders, AI search assistant
 
 ## Prerequisites
 
